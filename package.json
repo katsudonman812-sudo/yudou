@@ -1,0 +1,10 @@
+{
+  "name": "yudo-shukei",
+  "version": "1.0.0",
+  "description": "誘導集計（Netlify版）",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@netlify/blobs": "^11.1.13"
+  }
+}
